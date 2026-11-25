@@ -27,6 +27,8 @@ Puis au fil des années la voie verte s'est déroulée plus en avant, connaissan
 ### Coudun Vignemont
 - 2025 Oise-Hebdo : [En 2026, la voie verte va être prolongée jusqu'à Vignemont](https://nuage.velooise.fr/index.php/s/2e6BWcpbwpZpWNb)
 - 19/8/2026 Courrier Picard : [Début des travaux pour la voie verte de Vignemont](https://nuage.velooise.fr/index.php/s/Ak4BjtZp7L4F74x) 
+- 25/11/2026 Oise Hebdo : ["Le prolongement de la voie verte Compiègne­ Bienville jusqu’à Villers sur ­Coudun, puis Vignemont, porte
+désormais sa fréquentation à 78 000 passages en dix mois."](https://nuage.velooise.fr/index.php/s/2W8mi5YQFMjp7FN)
 
 
 ## Informations complementaires
