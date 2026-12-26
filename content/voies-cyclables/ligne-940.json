@@ -168,11 +168,28 @@
             2.5004585109184,
             49.2473356016174,
             0
-          ],
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "940-kml_141-pics",
+        "line": 940,
+        "name": "kml_141-pics",
+		"budget" : "400000",
+		"who" : "Armée-PICS",
+        "status": "wip",
+        "type": "bidirectionnelle",
+        "link": "/velo-oise-940"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
           [
-            2.50105298118169,
-            49.2473107622882,
-            0
+            2.5004902,
+            49.2473078
           ],
           [
             2.50191970676449,
