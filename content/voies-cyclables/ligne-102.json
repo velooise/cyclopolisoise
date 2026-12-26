@@ -496,9 +496,9 @@
         "line": 102,
         "name": "Compiegne-Roye-Villers-Coudun-Vignemont",
         "status": "done",
-		"doneAt": "07/09/2024",
-		"budget": "852800",
-		"who":"CCPS",
+        "doneAt": "07/09/2024",
+        "budget": "852800",
+        "who": "CCPS",
         "type": "voie-verte",
         "link": "/velo-oise-102"
       },
@@ -623,10 +623,10 @@
         "line": 102,
         "name": "Compiegne-Roye-Villers-Coudun-Vignemont-b",
         "status": "done",
-		"doneAt": "01/11/2026",
-		"who" : "CCPS",
+        "doneAt": "01/11/2026",
+        "who": "CCPS",
         "type": "voie-verte",
-		"budget": "1047030",
+        "budget": "1047030",
         "link": "/velo-oise-102"
       },
       "geometry": {
@@ -689,6 +689,96 @@
           ]
         ],
         "type": "LineString"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+	  "id": "compiegne-roye-vignemont-ressons",
+        "line": 102,
+        "name": "Vignemont-Ressons",
+        "status": "planned",
+        "who": "CCPS",
+        "type": "voie-verte",
+        "budget": "",
+        "link": "/velo-oise-102"
+		},
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            2.7664891,
+            49.4965546
+          ],
+          [
+            2.762792,
+            49.4975133
+          ],
+          [
+            2.7594788,
+            49.4988485
+          ],
+          [
+            2.7569766,
+            49.5001541
+          ],
+          [
+            2.7541046,
+            49.501934
+          ],
+          [
+            2.7520944,
+            49.5034221
+          ],
+          [
+            2.7511948,
+            49.5055034
+          ],
+          [
+            2.7511773,
+            49.5069311
+          ],
+          [
+            2.7524706,
+            49.5103084
+          ],
+          [
+            2.7528642,
+            49.5120415
+          ],
+          [
+            2.7527411,
+            49.5137031
+          ],
+          [
+            2.7517711,
+            49.5163498
+          ],
+          [
+            2.7502248,
+            49.5189782
+          ],
+          [
+            2.7488472,
+            49.5213553
+          ],
+          [
+            2.7477086,
+            49.5233812
+          ],
+          [
+            2.7447675,
+            49.5293739
+          ],
+          [
+            2.7410759,
+            49.5346792
+          ],
+          [
+            2.739296,
+            49.5375027
+          ]
+        ]
       }
     }
   ]
